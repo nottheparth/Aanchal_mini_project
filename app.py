@@ -26,12 +26,25 @@ st.subheader(
     "Evaluate efficiency gains as condenser pressure decreases"
 )
 
+# STUDENT DETAILS
 st.write("### Student Details")
 
-student_name = st.text_input("Student Name")
-enrollment = st.text_input("Enrollment Number")
-semester = st.selectbox("Semester", [3, 4, 5, 6, 7, 8])
-division = st.text_input("Division")
+st.write("**1. PATIL AANCHAL PARMESHWAR**")
+st.write("Enrollment No: 250280102093")
+
+st.write("**2. PATEL PURAB HITESHKUMAR**")
+st.write("Enrollment No: 250280102089")
+
+st.write("**3. PATEL SOHAM PRAVINKUMAR**")
+st.write("Enrollment No: 250280102091")
+
+st.write("**4. PATEL VANSH HIRENBHAI**")
+st.write("Enrollment No: 250280102092")
+
+st.write("**Group:** G21")
+st.write("**Division:** 3CA1")
+
+st.divider()
 
 st.markdown(
     "An Engineering Thermodynamics Micro Project "
