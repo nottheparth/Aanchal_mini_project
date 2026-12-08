@@ -26,6 +26,13 @@ st.subheader(
     "Evaluate efficiency gains as condenser pressure decreases"
 )
 
+st.write("### Student Details")
+
+student_name = st.text_input("Student Name")
+enrollment = st.text_input("Enrollment Number")
+semester = st.selectbox("Semester", [3, 4, 5, 6, 7, 8])
+division = st.text_input("Division")
+
 st.markdown(
     "An Engineering Thermodynamics Micro Project "
     "based on the Ideal Rankine Power Cycle."
